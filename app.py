@@ -1,11 +1,11 @@
 import streamlit as st
 import matplotlib.pyplot as plt
 
-from src.data_fetcher import get_stock_info, get_stock_history
-from src.news_fetcher import get_news
-from src.financial_analysis import analyze_financials
-from src.ai_agent import generate_ai_insights
-from src.report_generator import generate_report
+from scr.data_fetcher import get_stock_info, get_stock_history
+from scr.news_fetcher import get_news
+from scr.financial_analysis import analyze_financials
+from scr.ai_agent import generate_ai_insights
+from scr.report_generator import generate_report
 
 
 st.title("📈 Autonomous Equity Research Agent")
